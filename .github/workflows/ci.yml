@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.13.5"
+          cache: pip
+      - name: Check published checksums and executable mode
+        run: |
+          sha256sum -c SHA256SUMS
+          test -x run.sh
+          git ls-files --stage run.sh | grep -q '^100755 '
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --only-binary=:all: -r requirements.txt
+      - name: Reproduce and verify the probe
+        env:
+          PYTHON: python
+        run: ./run.sh
+      - name: Assert Gauss-law and WVHC checks
+        run: |
+          python3 - <<'PY'
+          import json
+
+          with open("results.json") as f:
+              r = json.load(f)
+
+          c = r["crosscheck"]
+          assert c["L"] == 4
+          assert 0 <= c["max_eigenvalue_difference"] < 1e-12
+          assert set(c["state_comparison"]) == {"0.5", "1.0", "1.5", "2.0", "3.0"}
+          for sector in c["state_comparison"].values():
+              assert sector["rows"]
+              for row in sector["rows"]:
+                  assert 0 <= row["density_matrix_residual"] < 1e-12
+
+          v = r["verification"]
+          assert v["total_wvhc_checks"] == 1971
+          assert v["total_wvhc_violations"] == 0
+          summaries = [
+              entry["wvhc_summary"]
+              for group in r["finite_size"].values()
+              for entry in group.values()
+          ]
+          assert sum(s["number_checked"] for s in summaries) == 1971
+          assert all(s["violations"] == 0 and s["minimum_ratio"] >= 1 for s in summaries)
+          print("PASS: link-versus-dual Gauss-law check < 1e-12; 1971/1971 WVHC checks")
+          PY
+
+  docker:
+    name: Docker build and verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Build image
+        run: docker build -t z2-gauge-mi-probe .
+      - name: Run verified calculation in container
+        run: docker run --rm z2-gauge-mi-probe ./run.sh

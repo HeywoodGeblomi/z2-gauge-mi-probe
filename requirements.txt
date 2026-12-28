@@ -1,0 +1,16 @@
+# Exact environment used for the v0.1 results (Python 3.13.5).
+# The pinned NumPy and SciPy releases require Python >= 3.12.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+
+# Transitive dependencies
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.65.0
+kiwisolver==1.5.1
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6
