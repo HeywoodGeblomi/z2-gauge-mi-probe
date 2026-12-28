@@ -1079,9 +1079,12 @@ def connected(c, psi, a, b):
 
 def wvhc(I, corr):
     rhs = float(abs(corr) ** 2 / 2.0)  # all tested operators are Pauli strings, norm 1
-    if abs(corr) < 1e-14:
+    if abs(corr) < 1e-12:
+        # Still enforce the inequality for correlators that vanish by symmetry.
+        if not I >= rhs:
+            raise RuntimeError(f"WVHC violation for near-zero correlator: I={I}, C={corr}")
         return dict(C=float(corr), rhs=rhs, ratio=None,
-                    status="correlator below 1e-14 roundoff threshold; ratio omitted")
+                    status="correlator below 1e-12 roundoff threshold; ratio omitted")
     return dict(C=float(corr), rhs=rhs, ratio=float(I / rhs), status="checked")
 
 

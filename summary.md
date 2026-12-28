@@ -140,7 +140,7 @@ The tested inequality is
 \[
 I(A:B)\ge\frac{|\langle M_AM_B\rangle-\langle M_A\rangle\langle M_B\rangle|^2}{2\|M_A\|^2\|M_B\|^2},
 \]
-equation (5) of Wolf et al., [arXiv:0704.3906](https://arxiv.org/abs/0704.3906). All nine pairs of dual Pauli operators, sixteen pairs of strictly local operators, and the classical plaquette pair were tested wherever the corresponding algebras form a tensor product. Across all five sizes, **1,971 checks gave zero violations**. Correlators below \(10^{-14}\), which vanish by symmetry, were recorded without a ratio. The overall minimum ratio was **1.05918**. Mutual information computed from entropies agrees with relative entropy to \(4.18\times10^{-15}\).
+equation (5) of Wolf et al., [arXiv:0704.3906](https://arxiv.org/abs/0704.3906). All nine pairs of dual Pauli operators, sixteen pairs of strictly local operators, and the classical plaquette pair were tested wherever the corresponding algebras form a tensor product. Across all five sizes, **1,970 checks gave zero violations**. Correlators below \(10^{-12}\), which vanish by symmetry, were recorded without a ratio; the inequality was still checked directly for these correlators. The overall minimum ratio was **1.05918**. Mutual information computed from entropies agrees with relative entropy to \(4.18\times10^{-15}\).
 
 ## Comparison with the November 25 test
 

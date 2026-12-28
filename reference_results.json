@@ -1132,19 +1132,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 3.0154536901889545e-16,
               "rhs": 4.5464804788370915e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.033506268973374054,
@@ -1156,19 +1156,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 7.944045133970214e-16,
               "rhs": 3.1553926545277915e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.9342078988703928,
@@ -1330,19 +1330,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 5.600128281779487e-16,
               "rhs": 1.5680718386193236e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.0010992604088363722,
@@ -1354,19 +1354,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 8.221600890126504e-16,
               "rhs": 3.379736059826446e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.9309934002713827,
@@ -1407,7 +1407,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.0007162081783089469,
@@ -1431,7 +1431,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.007545037884073957,
@@ -1455,31 +1455,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.3877787807814457e-17,
               "rhs": 9.62964972193618e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -1637,19 +1637,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 4.3077909859842204e-17,
               "rhs": 9.27853158946345e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -9.883454560779124e-05,
@@ -1661,19 +1661,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -2.3255178438124874e-16,
               "rhs": 2.7040166209451406e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.9306481512021041,
@@ -1714,7 +1714,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -9.807994177274404e-05,
@@ -1738,7 +1738,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0007162081783088914,
@@ -1762,31 +1762,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.6328888444377386e-17,
               "rhs": 1.3331629891446067e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -1944,19 +1944,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 4.3077909859842204e-17,
               "rhs": 9.27853158946345e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -2.0303367987117563e-05,
@@ -1968,19 +1968,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 2.1153742546881397e-16,
               "rhs": 2.2374041186987014e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.9305988861982961,
@@ -2021,7 +2021,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -1.904257790591446e-05,
@@ -2045,7 +2045,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -9.807994177291057e-05,
@@ -2069,31 +2069,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -9.722833804931008e-18,
               "rhs": 4.726674859915459e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -2251,19 +2251,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -2.7282676244566733e-16,
               "rhs": 3.72172211532923e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -1.1111570173515375e-05,
@@ -2275,19 +2275,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -2.880629356125065e-16,
               "rhs": 4.149012743684754e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.9305902400305606,
@@ -2328,7 +2328,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -6.9653016038784266e-06,
@@ -2352,7 +2352,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -1.9042577906275282e-05,
@@ -2376,31 +2376,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -2.4498847400680772e-18,
               "rhs": 3.000967619809215e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -2558,19 +2558,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.0051512300629848e-16,
               "rhs": 5.051644976485657e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -9.597187298022457e-06,
@@ -2582,19 +2582,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -4.5459638930628e-16,
               "rhs": 1.0332893858515347e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.9305883314764751,
@@ -2635,7 +2635,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -4.947863485205151e-06,
@@ -2659,7 +2659,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -6.9653016042114935e-06,
@@ -2683,31 +2683,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 5.872174732054583e-17,
               "rhs": 1.7241218041890158e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -2865,19 +2865,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 2.7282676244566733e-16,
               "rhs": 3.72172211532923e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -9.330535429869996e-06,
@@ -2889,19 +2889,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 1.0051512300629842e-16,
               "rhs": 5.0516449764856507e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.9305879403003754,
@@ -2942,7 +2942,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -4.947863485427195e-06,
@@ -2966,7 +2966,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -4.947863485205151e-06,
@@ -2990,31 +2990,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 5.12662874569629e-18,
               "rhs": 1.314116114809976e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -3858,19 +3858,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.0616932882093417e-15,
               "rhs": 5.635963191143821e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.2162673316489792,
@@ -3882,19 +3882,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 5.091624517946679e-16,
               "rhs": 1.2962320115877872e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.6379574478843217,
@@ -4056,19 +4056,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 7.652247643016932e-16,
               "rhs": 2.9278446995029094e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.03887814387533167,
@@ -4080,19 +4080,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.045149782680551e-15,
               "rhs": 5.461690341186015e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.5449590602706096,
@@ -4133,7 +4133,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.01802471036028397,
@@ -4157,7 +4157,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.046771558738567975,
@@ -4181,31 +4181,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -1.8041124150158794e-16,
               "rhs": 1.6274108030072143e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -4363,19 +4363,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 1.201190449136564e-16,
               "rhs": 7.214292475484502e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.01661887484439334,
@@ -4387,19 +4387,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -9.341274802180354e-16,
               "rhs": 4.36297074649248e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.4987282069949051,
@@ -4440,7 +4440,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.010204081632653017,
@@ -4464,7 +4464,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.018024710360285134,
@@ -4488,31 +4488,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 3.1553626428408434e-17,
               "rhs": 4.978156703917776e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -4670,19 +4670,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.6319097403525547e-16,
               "rhs": 1.3315647003287713e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.009874915906952436,
@@ -4694,19 +4694,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -4.345271191367144e-16,
               "rhs": 9.44069086326262e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.4716283200762686,
@@ -4747,7 +4747,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.007116393996442816,
@@ -4771,7 +4771,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.010204081632653628,
@@ -4795,31 +4795,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -5.732858701419411e-17,
               "rhs": 1.6432834445220127e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -4977,19 +4977,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.9860472640386944e-16,
               "rhs": 1.9721918674977916e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.007142255307072808,
@@ -5001,19 +5001,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 2.316066956383789e-16,
               "rhs": 2.682083073226434e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.45533931931861715,
@@ -5054,7 +5054,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.0057267377600265235,
@@ -5078,7 +5078,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.007116393996443371,
@@ -5102,31 +5102,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -1.3018394997222734e-18,
               "rhs": 8.473930415185697e-37,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -5284,19 +5284,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 7.42250234042738e-16,
               "rhs": 2.754677049682497e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.005967758992713859,
@@ -5308,19 +5308,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 7.867182079509577e-16,
               "rhs": 3.0946276936078316e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.4465084822586743,
@@ -5361,7 +5361,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.005166812200949167,
@@ -5385,7 +5385,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.005726737760027134,
@@ -5409,31 +5409,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 3.8310999578076485e-18,
               "rhs": 7.338663443356884e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -5591,19 +5591,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 5.934023960775037e-17,
               "rhs": 1.7606320183526125e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.0056328682325204405,
@@ -5615,19 +5615,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -8.786163289867761e-16,
               "rhs": 3.8598332678109943e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.44370093064134575,
@@ -5668,7 +5668,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.0051668122009476125,
@@ -5692,7 +5692,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0051668122009475015,
@@ -5716,31 +5716,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 5.805161379735552e-17,
               "rhs": 1.684994932238659e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -6461,19 +6461,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -5.163594058375496e-16,
               "rhs": 1.3331351799845361e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.271071725503395,
@@ -6485,19 +6485,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 1.834488638568513e-15,
               "rhs": 1.6826742825184782e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.35651962573340845,
@@ -6659,19 +6659,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -2.399105095889975e-16,
               "rhs": 2.877852630562623e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.0421859532271916,
@@ -6683,19 +6683,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.6391280575677105e-16,
               "rhs": 1.343370394552848e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.1836004339512402,
@@ -6736,7 +6736,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.0030860008617681345,
@@ -6760,7 +6760,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0174624320660009,
@@ -6784,31 +6784,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.457167719820518e-16,
               "rhs": 1.0616688818434638e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -6966,19 +6966,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 2.4073692370297024e-16,
               "rhs": 2.897713321698486e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.013600783102820153,
@@ -6990,19 +6990,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 3.999423536587566e-15,
               "rhs": 7.997694312505296e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.10472927322357764,
@@ -7043,7 +7043,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.0008426644011164108,
@@ -7067,7 +7067,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.003086000861767746,
@@ -7091,31 +7091,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -5.033417703034861e-17,
               "rhs": 1.266764688661237e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -7273,19 +7273,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -2.6157344219704237e-18,
               "rhs": 3.4210332831404735e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.005619353904899694,
@@ -7297,19 +7297,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 7.7977676517461e-16,
               "rhs": 3.0402590175308944e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.06374802441220001,
@@ -7350,7 +7350,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.00033905414689600066,
@@ -7374,7 +7374,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0008426644011182982,
@@ -7398,31 +7398,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.2393964853978143e-17,
               "rhs": 7.680518240082273e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -7580,19 +7580,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -2.0556100108642165e-16,
               "rhs": 2.1127662583825922e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.0027232102799024343,
@@ -7604,19 +7604,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -4.4146856191306255e-16,
               "rhs": 9.744724557879378e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.04183379618387094,
@@ -7657,7 +7657,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.00020350825292758667,
@@ -7681,7 +7681,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0003390541468972774,
@@ -7705,31 +7705,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 3.2941654877165997e-17,
               "rhs": 5.425763130231571e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -7887,19 +7887,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -3.547124599707566e-17,
               "rhs": 6.29104646292528e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.0015993620137538295,
@@ -7911,19 +7911,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 3.055733965656183e-15,
               "rhs": 4.668755034432431e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.030983347976840922,
@@ -7964,7 +7964,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.00016612019397543865,
@@ -7988,7 +7988,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0002035082529277532,
@@ -8012,31 +8012,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -1.9620084473688603e-17,
               "rhs": 1.9247385737733829e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -8194,19 +8194,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 9.565547692281822e-17,
               "rhs": 4.574985132665905e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.0012980445429592747,
@@ -8218,19 +8218,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 4.467098577870643e-16,
               "rhs": 9.977484852206959e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.027699850831600585,
@@ -8271,7 +8271,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.00016612019397549416,
@@ -8295,7 +8295,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.00016612019397732602,
@@ -8319,31 +8319,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -3.8399645575749246e-17,
               "rhs": 7.372663901715793e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -9064,19 +9064,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -3.903127820947816e-18,
               "rhs": 7.617203393328423e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.2251828721983049,
@@ -9088,19 +9088,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 1.5871819919558693e-15,
               "rhs": 1.2595733377945005e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.2586742117235795,
@@ -9262,19 +9262,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 2.225232800754809e-16,
               "rhs": 2.475830508777545e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.027186938522981374,
@@ -9286,19 +9286,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 1.8092265968808986e-15,
               "rhs": 1.6366504394306188e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.09821416894741754,
@@ -9339,7 +9339,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -0.0007162081783090024,
@@ -9363,7 +9363,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.007545037884072681,
@@ -9387,31 +9387,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 2.2551405187698492e-17,
               "rhs": 2.5428293796987723e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -9569,19 +9569,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -4.542227354209493e-18,
               "rhs": 1.0315914668664485e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.006677886969780923,
@@ -9593,19 +9593,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -9.108198134507339e-16,
               "rhs": 4.147963662872149e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.04124658231969239,
@@ -9646,7 +9646,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -9.807994177243873e-05,
@@ -9670,7 +9670,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0007162081783075036,
@@ -9694,31 +9694,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -1.6366793785898754e-17,
               "rhs": 1.3393596941506704e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -9876,19 +9876,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -6.916050363447978e-18,
               "rhs": 2.3915876314874454e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.002070216733270719,
@@ -9900,19 +9900,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -3.55708301138156e-16,
               "rhs": 6.326419774929655e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.01825867651703119,
@@ -9953,7 +9953,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -1.9042577906996927e-05,
@@ -9977,7 +9977,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -9.807994177199464e-05,
@@ -10001,31 +10001,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 2.0607942195219846e-17,
               "rhs": 2.123436407607613e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -10183,19 +10183,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 5.010130233926126e-18,
               "rhs": 1.2550702480450329e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.0007341273012863411,
@@ -10207,19 +10207,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.336636962131245e-16,
               "rhs": 8.932991842677218e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.008540672704906514,
@@ -10260,7 +10260,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -6.965301603378826e-06,
@@ -10284,7 +10284,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -1.9042577905581393e-05,
@@ -10308,31 +10308,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 2.474908622871752e-17,
               "rhs": 3.0625863457824757e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -10490,19 +10490,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -4.485161803027812e-18,
               "rhs": 1.0058338199669847e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.00030957219965857666,
@@ -10514,19 +10514,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.8917484744438175e-16,
               "rhs": 1.7893561452802552e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.004561305904594659,
@@ -10567,7 +10567,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -4.947863486287618e-06,
@@ -10591,7 +10591,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -6.965301603656382e-06,
@@ -10615,31 +10615,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.3731008727013185e-17,
               "rhs": 9.427030033065613e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -10797,19 +10797,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 1.5367094773736878e-17,
               "rhs": 1.1807380089250563e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.00020910356241495812,
@@ -10821,19 +10821,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -5.777529060631875e-16,
               "rhs": 1.6689921023222918e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.003481756425671283,
@@ -10874,7 +10874,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -4.947863485565973e-06,
@@ -10898,7 +10898,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -4.947863484067172e-06,
@@ -10922,31 +10922,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.3364976818869051e-17,
               "rhs": 8.931130268445355e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -11667,19 +11667,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 8.95081526784367e-17,
               "rhs": 4.0058546979531676e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.15955312534453112,
@@ -11691,19 +11691,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 1.5133443732168859e-15,
               "rhs": 1.1451055959736046e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.16908401605813417,
@@ -11865,19 +11865,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.4351227802934327e-17,
               "rhs": 1.0297886972585762e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.013104520632555572,
@@ -11889,19 +11889,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 1.124766314598086e-15,
               "rhs": 6.325496312272803e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.04248007546012785,
@@ -11942,7 +11942,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -9.52966659220067e-05,
@@ -11966,7 +11966,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -0.0022810476247931977,
@@ -11990,31 +11990,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -1.734723475976807e-18,
               "rhs": 1.504632769052528e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -12172,19 +12172,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -8.185955747164818e-18,
               "rhs": 3.3504935747270353e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.002168060908207087,
@@ -12196,19 +12196,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 5.14143651054245e-16,
               "rhs": 1.3217184695969461e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.011830309890300154,
@@ -12249,7 +12249,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -5.554339960633925e-06,
@@ -12273,7 +12273,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -9.529666592147934e-05,
@@ -12297,31 +12297,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -1.4334925952951012e-17,
               "rhs": 1.0274505103829424e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -12479,19 +12479,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -6.5004724890465775e-18,
               "rhs": 2.1128071290425702e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.00044979771157071835,
@@ -12503,19 +12503,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.4842577932710344e-15,
               "rhs": 1.1015105984429003e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.0034584779899031067,
@@ -12556,7 +12556,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -4.0499613429556547e-07,
@@ -12580,7 +12580,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -5.55433996016208e-06,
@@ -12604,31 +12604,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -4.239766672642882e-18,
               "rhs": 8.987810719226648e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -12786,19 +12786,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": 2.664342726971355e-18,
               "rhs": 3.5493610833825776e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -0.00010511610858222805,
@@ -12810,19 +12810,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -8.181239784959427e-16,
               "rhs": 3.346634220950148e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.0010473433933061685,
@@ -12863,7 +12863,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -5.547544046358155e-08,
@@ -12887,7 +12887,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -4.049961341567876e-07,
@@ -12911,31 +12911,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 5.124725358983515e-18,
               "rhs": 1.3131405002504358e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -13093,19 +13093,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -8.77966732419936e-18,
               "rhs": 3.854127916180698e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -2.794019591323454e-05,
@@ -13117,19 +13117,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 1.8464112806044352e-15,
               "rhs": 1.704617308571655e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.0003480150155629224,
@@ -13170,7 +13170,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -2.9035494342188883e-08,
@@ -13194,7 +13194,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -5.5475438520691256e-08,
@@ -13218,31 +13218,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 7.910921001522012e-18,
               "rhs": 3.1291335546161016e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -13400,19 +13400,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -3.624737114127506e-18,
               "rhs": 6.569359573266702e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": -1.3646391111640664e-05,
@@ -13424,19 +13424,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": 5.696548022855062e-16,
               "rhs": 1.6225329688346958e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 0.0001965272559153583,
@@ -13477,7 +13477,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -2.9035494564233488e-08,
@@ -13501,7 +13501,7 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -2.9035494203411005e-08,
@@ -13525,31 +13525,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 8.981380275362026e-18,
               "rhs": 4.0332595825331027e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -14265,19 +14265,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -2.4004472785114458e-15,
               "rhs": 2.881073568456503e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": 0.6419941724907077,
@@ -14289,19 +14289,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -2.4638913469469375e-15,
               "rhs": 3.0353802847799972e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": -0.4121565175120269,
@@ -14463,19 +14463,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.2506890260563717e-15,
               "rhs": 7.821115199489178e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": 0.4121565175120263,
@@ -14487,25 +14487,25 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.2455187404651806e-15,
               "rhs": 7.75658466424985e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 4.1633363423443333e-17,
               "rhs": 8.666684749742546e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "C_BB": 0.1428914549724729,
@@ -14528,25 +14528,25 @@
               "C": 4.0791200245773933e-16,
               "rhs": 8.319610087454136e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_E_next": {
               "C": -2.0494007028328954e-17,
               "rhs": 2.1000216203859826e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_BE": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -3.6323869899317623e-16,
               "rhs": 6.597117622312765e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_E": {
               "C": 0.412156517512026,
@@ -14564,13 +14564,13 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -8.456578036084103e-17,
               "rhs": 3.5756856040190034e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_E": {
               "C": 0.6419941724907066,
@@ -14588,25 +14588,25 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -0.14709695802488545,
@@ -14770,19 +14770,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.682308283005402e-15,
               "rhs": 1.4150805795342918e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": 0.3590374722398708,
@@ -14794,19 +14794,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.8625105974799143e-15,
               "rhs": 1.7344728628624938e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": -0.052498296498595526,
@@ -14835,25 +14835,25 @@
               "C": -2.0494007028328954e-17,
               "rhs": 2.1000216203859826e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_E_next": {
               "C": -2.3086975391638574e-18,
               "rhs": 2.6650421636706254e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_BE": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": 1.0700396530823363e-16,
               "rhs": 5.724924295842833e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_E": {
               "C": 0.35903747223987015,
@@ -14871,13 +14871,13 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -2.1388930747338752e-17,
               "rhs": 2.2874317925722654e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_E": {
               "C": 0.4121565175120262,
@@ -14895,31 +14895,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.3877787807814457e-17,
               "rhs": 9.62964972193618e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -15077,19 +15077,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.3620240785506648e-15,
               "rhs": 9.275547952758937e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": 0.3127644499001143,
@@ -15101,25 +15101,25 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.4016726641347052e-15,
               "rhs": 9.823431286912411e-31,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 2.341876692568689e-16,
               "rhs": 2.742193221598231e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "C_BB": 0.03126711517954195,
@@ -15142,25 +15142,25 @@
               "C": -2.3086975391638574e-18,
               "rhs": 2.6650421636706254e-36,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_E_next": {
               "C": -7.060887048468993e-17,
               "rhs": 2.4928062955618582e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_BE": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -1.3550271371727375e-16,
               "rhs": 9.180492712372724e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_E": {
               "C": 0.31276444990011365,
@@ -15178,13 +15178,13 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -7.236394350398282e-17,
               "rhs": 2.6182701597238086e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_E": {
               "C": 0.3590374722398699,
@@ -15202,25 +15202,25 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -0.027568935207281823,
@@ -15384,19 +15384,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.717937392804232e-15,
               "rhs": 1.475654442797501e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": 0.29647095973493176,
@@ -15408,19 +15408,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.8088724447510687e-15,
               "rhs": 1.6360097606898542e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": -0.02514110435672693,
@@ -15449,25 +15449,25 @@
               "C": -7.060887048468993e-17,
               "rhs": 2.4928062955618582e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_E_next": {
               "C": -4.994590570149032e-17,
               "rhs": 1.2472967481710817e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_BE": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": 1.4851674579141592e-16,
               "rhs": 1.1028611890236029e-32,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_E": {
               "C": 0.2964709597349313,
@@ -15485,13 +15485,13 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": 1.1156022948292509e-16,
               "rhs": 6.222842401141454e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_E": {
               "C": 0.31276444990011354,
@@ -15509,31 +15509,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -1.0842021724855044e-17,
               "rhs": 5.877471754111438e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -15691,19 +15691,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.4626812736098181e-15,
               "rhs": 1.0697182540844199e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": 0.2810262803020682,
@@ -15715,25 +15715,25 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.4686078877268448e-15,
               "rhs": 1.0784045639467525e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": 3.6429192995513035e-17,
               "rhs": 6.63543051152168e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "C_BB": 0.019184888749002732,
@@ -15756,25 +15756,25 @@
               "C": -4.994590570149032e-17,
               "rhs": 1.2472967481710817e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_E_next": {
               "C": -1.1111213218622974e-16,
               "rhs": 6.172952959485096e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_BE": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -9.21963731604851e-17,
               "rhs": 4.250085611973708e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_E": {
               "C": 0.2810262803020678,
@@ -15792,13 +15792,13 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -5.831023790728702e-17,
               "rhs": 1.7000419224022064e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_E": {
               "C": 0.29647095973493137,
@@ -15816,25 +15816,25 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": -0.015444679432863578,
@@ -15998,19 +15998,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "XZ": {
               "C": -1.66061405450299e-15,
               "rhs": 1.3788195190064297e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YX": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "YY": {
               "C": 0.2810262803020681,
@@ -16022,19 +16022,19 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZX": {
               "C": -1.787608233578948e-15,
               "rhs": 1.5977715983796237e-30,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZY": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "ZZ": {
               "C": -0.020408163265306083,
@@ -16063,25 +16063,25 @@
               "C": -1.1111213218622974e-16,
               "rhs": 6.172952959485096e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_E_next": {
               "C": -1.065460591254929e-16,
               "rhs": 5.676031357586515e-33,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "B_BE": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_B": {
               "C": -1.109941371431847e-17,
               "rhs": 6.159849240080047e-35,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_E": {
               "C": 0.28102628030206744,
@@ -16099,13 +16099,13 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_B": {
               "C": -8.649156620419308e-19,
               "rhs": 3.7403955122271575e-37,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "E_next_E": {
               "C": 0.28102628030206755,
@@ -16123,31 +16123,31 @@
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_B": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_E_next": {
               "C": 0.0,
               "rhs": 0.0,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             },
             "BE_BE": {
               "C": 1.745565497701662e-17,
               "rhs": 1.5234994533832257e-34,
               "ratio": null,
-              "status": "correlator below 1e-14 roundoff threshold; ratio omitted"
+              "status": "correlator below 1e-12 roundoff threshold; ratio omitted"
             }
           },
           "classical_plaquette": {
@@ -17721,7 +17721,7 @@
         "m_MI_strict_local": 2.2393402517738297,
         "I_chord_power_exponent": 6.039372265750917,
         "wvhc_summary": {
-          "number_checked": 96,
+          "number_checked": 95,
           "minimum_ratio": 1.1452171530554152,
           "minimum_at": {
             "d": 1,
@@ -17843,7 +17843,7 @@
     }
   },
   "verification": {
-    "total_wvhc_checks": 1971,
+    "total_wvhc_checks": 1970,
     "total_wvhc_violations": 0,
     "minimum_wvhc_ratio": 1.05917806781199,
     "max_relative_entropy_difference": 4.1772141301521515e-15

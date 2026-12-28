@@ -46,16 +46,26 @@ PYTHON=python ./run.sh
 
 `./run.sh` runs the calculation in a temporary directory and replaces `results.json` and `mi_vs_gap.png` only if every check passes. It exits nonzero unless:
 
-- all 1,971 Wolf–Verstraete–Hastings–Cirac checks across the five lattice sizes pass;
+- all recorded Wolf–Verstraete–Hastings–Cirac checks across the five lattice sizes pass (1,970; see below);
 - every recorded link-versus-dual cross-check residual, including eigenvalue and reduced-density-matrix differences, is below 10⁻¹²;
 - the analytic-spectrum and Euclidean-time checks pass, and the plot is a valid PNG;
-- all results agree with `reference_results.json`, excluding runtime, within an absolute tolerance of 10⁻¹² plus a relative tolerance of 10⁻¹⁰.
+- all results agree with `reference_results.json`, excluding runtime, using the cross-platform tolerances described below.
 
 The wrapper also requires the dependency versions listed in `requirements.txt`. Use `./run.sh --check-only` to verify existing outputs without recomputing them. Running `python probe.py` directly regenerates both outputs next to the script without the additional wrapper checks.
 
+### Cross-platform verification
+
+Different CPU and BLAS implementations produce slightly different floating-point results. The reference comparison uses an absolute tolerance of 10⁻⁹ plus a relative tolerance of 10⁻⁷ for physical quantities. Discrete parameters and the structure of the output must match exactly. The link-versus-dual eigenvalue and density-matrix checks still require residuals below 10⁻¹², and every recorded WVHC ratio must still be at least 1.
+
+Logarithmic slopes, fits, and WVHC ratios amplify small absolute errors when their inputs are small. At L = 14, these derived values are recomputed from their own inputs, and their comparison tolerances account for the differences in those inputs. Ratios and logarithmic fits involving values below 10⁻¹² in magnitude are not compared directly with the reference; the underlying values and the WVHC inequalities are still checked.
+
+The probe records a WVHC ratio when |C| ≥ 10⁻¹², giving a stable total of 1,970 ratios. The initial release used 10⁻¹⁴ and recorded one additional ratio, at L = 16 and g/J = 2, for a correlator that vanishes by symmetry and whose roundoff lay near that threshold. The inequality itself is still checked for every correlator whose ratio is omitted. No reported spectral gap, mutual information, or decay rate changes because of this threshold.
+
+The periodic XX ring has a unique ground state at zero magnetization for each tested size, L = 8, 10, 12, 14, and 16. This follows from the Jordan–Wigner boundary condition, which depends on the number of fermions. Some excited XX levels are degenerate, so the magnetization of an individual excited eigenvector depends on the basis chosen by the eigensolver. Their energies are compared directly; magnetization weights are compared as sums over the complete first excited multiplet, and the partially recorded second excited multiplet is checked for normalization and allowed magnetization sectors.
+
 ## Results and verification
 
-In the reference data, the explicit L = 4 link-lattice Hamiltonian with Gauss's law agrees with the dual Hamiltonian to a maximum eigenvalue difference of 2.49×10⁻¹⁴. All 1,971 tested correlation bounds hold, with a minimum ratio of mutual information to the bound of 1.05918.
+In the reference data, the explicit L = 4 link-lattice Hamiltonian with Gauss's law agrees with the dual Hamiltonian to a maximum eigenvalue difference of 2.49×10⁻¹⁴. All 1,970 tested correlation bounds hold, with a minimum ratio of mutual information to the bound of 1.05918.
 
 The primary ladder Hamiltonian is anisotropic: H = −J Σᵢ Bᵢ − g Σᵢ Xᵣᵢ, with electric terms only on the rungs. Its reported gap Δ₀ is taken over the union of the charge-free sector and a sector with static charges; the charge-free sector alone has a different gap. The full Kogut–Susskind Hamiltonian is included in the cross-checks. See [summary.md](summary.md).
 

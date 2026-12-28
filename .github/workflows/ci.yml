@@ -53,16 +53,24 @@ jobs:
                   assert 0 <= row["density_matrix_residual"] < 1e-12
 
           v = r["verification"]
-          assert v["total_wvhc_checks"] == 1971
+          import sys
+          sys.path.insert(0, ".")
+          from verify import EXPECTED_COUNTS
+          total = v["total_wvhc_checks"]
+          assert total == 1970
           assert v["total_wvhc_violations"] == 0
+          for L, group in r["finite_size"].items():
+              for model, entry in group.items():
+                  expected = EXPECTED_COUNTS[L][model]
+                  assert entry["wvhc_summary"]["number_checked"] == expected
           summaries = [
               entry["wvhc_summary"]
               for group in r["finite_size"].values()
               for entry in group.values()
           ]
-          assert sum(s["number_checked"] for s in summaries) == 1971
+          assert sum(s["number_checked"] for s in summaries) == total
           assert all(s["violations"] == 0 and s["minimum_ratio"] >= 1 for s in summaries)
-          print("PASS: link-versus-dual Gauss-law check < 1e-12; 1971/1971 WVHC checks")
+          print(f"PASS: link-versus-dual Gauss-law check < 1e-12; {total}/{total} WVHC checks")
           PY
 
   docker:

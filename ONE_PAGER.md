@@ -29,7 +29,7 @@ Exact diagonalization, periodic ring L = 14, J = 1, γ = 0:
 
 Here m_MI is the fitted slope of −½ log I(d) over d = 2–5 (d = 2–4 for local algebras). Gapped ℤ₂ data decay approximately exponentially. Critical ℤ₂ and XX data fit power laws in the chord distance far better; their exponential fits are merely short-window slopes, and their finite-size gaps close as L grows. The XX chain has a global U(1) symmetry; it is not a U(1) gauge theory.
 
-At L = 4, the explicit link lattice with Gauss's law matches the dual spectrum to within 2.49×10⁻¹⁴. Across L = 8–16, **1,971/1,971** tested WVHC inequalities hold.
+At L = 4, the explicit link lattice with Gauss's law matches the dual spectrum to within 2.49×10⁻¹⁴. Across L = 8–16, **1,970/1,970** tested WVHC inequalities hold.
 
 ### Two traps we refuse to step in — [Physics]
 1. **Space is not Euclidean time.** On this non-relativistic lattice, spatial decay tracks ξ⁻¹ = log(g/J), not Δ₀. The fitted rates still sit 8–20% above ξ⁻¹ because of prefactors and finite size. Euclidean-time decay of the zero-momentum dual-spin correlator recovers Δ₀ to at least seven significant digits for g/J ≥ 1. The two quantities coincide only in a Lorentz-invariant continuum with unit velocity.
