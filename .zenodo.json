@@ -1,0 +1,28 @@
+{
+  "upload_type": "software",
+  "title": "z2-gauge-mi-probe: mutual-information probe of a finite Z2 lattice gauge ladder, and the failed observer-creates-the-gap hypothesis",
+  "description": "<p>Ground-state mutual information, correlations and spectral gaps of a periodic Z2 lattice gauge ladder at zero external measurement (gamma = 0), computed by exact diagonalization of the full finite Hilbert space. The main ring is L = 14, J = 1; L = 8, 10, 12 and 16 are also computed. At gamma = 0 the vacuum mutual information distinguishes the gapped and critical regimes. All 1,970 recorded Wolf-Verstraete-Hastings-Cirac checks hold (minimum ratio 1.05918), and the explicit L = 4 link lattice with Gauss's law matches the dual spectrum to a maximum eigenvalue difference of 2.49e-14.</p><p>The honest result is negative. The hypothesis that observation creates the mass gap failed: on November 25, external monitoring of a 3x3 Z2 torus failed both locked criteria. The Hamiltonian gap, Delta_0 = 4.7755, was already present at monitoring rate gamma = 0, and monitoring produced only a Liouvillian relaxation gap that slid with gamma and never locked onto Delta_0. The later mutual-information calculation applies no monitoring and does not reverse that conclusion. Spatial mutual-information decay tracks the inverse spatial correlation length, not the energy gap. Nothing here shows that observation or information creates a mass gap.</p><p>Scope: a finite 1+1-dimensional discrete Z2 lattice gauge ladder. It is not four-dimensional SU(3) Yang-Mills and makes no claim about the Jaffe-Witten existence and mass-gap problem.</p><p>Version 0.1.1 is a packaging release. It adds a technical one-pager and a CDPS one-pager, each as a PDF and a 300 DPI PNG, plus this metadata. The calculation, results and v0.1.0 tag are unchanged. The earlier v0.1.0 GitHub Release, published by Core4, has no attached assets.</p>",
+  "creators": [
+    {
+      "name": "Geblomi, Heywood"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Z2 lattice gauge theory",
+    "mutual information",
+    "spectral gap",
+    "exact diagonalization",
+    "negative result",
+    "falsification",
+    "Wolf-Verstraete-Hastings-Cirac",
+    "CDPS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/HeywoodGeblomi/z2-gauge-mi-probe",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "version": "v0.1.1"
+}
